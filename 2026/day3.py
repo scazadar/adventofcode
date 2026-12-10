@@ -7,10 +7,6 @@ import math
 start = time.time()
 
 #Main
-
-
-
-
 lines = tuple([line.strip() for line in open("inputs/day3").readlines()])
 
 ps = []
